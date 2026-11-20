@@ -4,6 +4,7 @@ import Hero from "@/components/Home/Hero";
 import ReportCarouselSection from "@/components/Home/ReportCarouselSection";
 import HealthIdentitySection from "@/components/Home/HealthIdentitySection";
 import LovedOnesSection from "@/components/Home/LovedOnesSection";
+import SupportedBySection from "@/components/Home/SupportedBySection";
 import DataControlSection from "@/components/Home/DataControlSection";
 import Howitworks from "@/components/Home/Howitworks";
 import Realconsequences from "@/components/Home/Realconsequences";
@@ -67,6 +68,8 @@ export default function Home() {
         <div className={`${stickyPanelClass} top-0 md:top-[5px] bg-white py-6 md:py-12 px-4 md:px-8`}>
           <LovedOnesSection />
         </div>
+
+        <SupportedBySection />
 
         {/* <div className="sticky top-[5px] h-screen z-0">
           <Subscription />
