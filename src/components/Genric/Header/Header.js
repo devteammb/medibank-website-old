@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FiArrowUpRight } from "react-icons/fi";
 import { FiArrowRight } from "react-icons/fi";
@@ -75,7 +76,7 @@ export default function Header() {
       >
         {/* items container */}
         <div className="flex items-center px-4 md:px-10 h-[64px] md:h-[72px]">
-          <a href="/" className="flex items-center gap-2">
+          <Link href="/" className="flex items-center gap-2">
             <Image
               src="/images/ml_logo.png"
               alt="Medibank Logo"
@@ -84,12 +85,12 @@ export default function Header() {
               className="h-auto w-[96px] md:w-[110px]"
               priority
             />
-          </a>
+          </Link>
 
           {/* desktop menu */}
           <nav className="hidden lg:flex items-center ml-auto gap-6 text-[15px] font-semibold xl:gap-8 2xl:gap-10">
             {/* Home */}
-            <a
+            <Link
               href="/"
               className={`group flex items-center gap-1 transition-all ${
                 isActive("/") ? activeText : inactiveText
@@ -101,7 +102,7 @@ export default function Header() {
                 size={18}
                 className="transition-transform duration-200 group-hover:rotate-45"
               />
-            </a>
+            </Link>
 
             {/* For Doctors */}
             <a
