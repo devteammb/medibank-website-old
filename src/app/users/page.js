@@ -7,7 +7,7 @@ import { createGsapContext } from "@/lib/gsap";
 import Howitworks from "@/components/Home/Howitworks";
 
 const DEMO_VIDEO_URL =
-  "https://www.youtube.com/embed/N5_dq0VgBYQ?si=OuzzsAPhXUtaYySh&autoplay=1&rel=0";
+  "https://www.youtube.com/embed/Mo4rj9U0aKI?autoplay=1&rel=0";
 
 function PhoneMockup({ children, className = "" }) {
   return (
