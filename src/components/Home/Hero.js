@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { createGsapContext } from "@/lib/gsap";
+import PlayStoreButton from "@/components/Genric/PlayStoreButton";
 
 export default function Hero() {
   const heroImages = [
@@ -181,25 +182,9 @@ export default function Hero() {
                 )}
               </p>
 
-              {/* <div className="hero-animate mt-4 md:mt-7">
-                <a
-                  href="/claim"
-                  className="
-                    inline-flex items-center justify-center !cursor-pointer
-                    rounded-2xl px-5 py-2.5 text-[13px] md:px-8 md:py-3 md:text-base
-                    font-semibold text-white
-                    bg-gradient-to-b from-[#d81b60] via-[#7b1fa2] to-[#3b0aa3]
-                    shadow-[0_12px_30px_rgba(123,31,162,0.45)]
-                    transition-all duration-300 ease-out
-                    hover:-translate-y-1
-                    hover:shadow-[0_22px_50px_rgba(216,27,96,0.6)]
-                    hover:brightness-110
-                    active:scale-[0.97]
-                  "
-                >
-                  Claim Your Health Identity
-                </a>
-              </div> */}
+              <div className="hero-animate mt-4 md:mt-7">
+                <PlayStoreButton />
+              </div>
             </div>
 
             {/* Right side kept mostly visual (optional) */}

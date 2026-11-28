@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { MdAlternateEmail } from "react-icons/md";
 import { IoLocationOutline } from "react-icons/io5";
+import PlayStoreButton from "@/components/Genric/PlayStoreButton";
 
 
 export default function Footer() {
@@ -20,6 +21,7 @@ export default function Footer() {
 						<p className="text-base md:text-[15px] text-[#1D225B] leading-tight max-w-sm">
 							India&apos;s First Health Identity Infrastructure. Your complete medical history - secure, portable, and always with you.
 						</p>
+						<PlayStoreButton />
 					</div>
 
 					<div className="space-y-4">
