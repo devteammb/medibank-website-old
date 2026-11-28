@@ -24,9 +24,10 @@ export const metadata = {
   description: "Read MediBank's privacy, terms, refund, and cancellation policies.",
 };
 
-export default function PolicyPage({ searchParams }) {
-  const activePolicy = Object.hasOwn(policies, searchParams?.view)
-    ? searchParams.view
+export default async function PolicyPage({ searchParams }) {
+  const resolvedSearchParams = await searchParams;
+  const activePolicy = Object.hasOwn(policies, resolvedSearchParams?.view)
+    ? resolvedSearchParams.view
     : "privacy";
   const policy = policies[activePolicy];
 

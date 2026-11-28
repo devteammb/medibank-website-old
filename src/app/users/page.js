@@ -452,15 +452,7 @@ export default function UsersPage() {
             </p>
 
             <h1
-              className="
-                mx-auto mt-4 max-w-4xl
-                text-5xl md:text-7xl
-                font-extrabold
-                leading-[1.05]
-                tracking-[-0.02em]
-                bg-[linear-gradient(180deg,#9F028D_0%,#0E1896_105%)]
-                bg-clip-text text-transparent
-              "
+              className="mx-auto mt-4 max-w-4xl text-5xl md:text-7xl font-extrabold leading-[1.05] tracking-[-0.02em] bg-[linear-gradient(180deg,#9F028D_0%,#0E1896_105%)] bg-clip-text text-transparent"
             >
               Sneak Peek of
               <br />
@@ -471,25 +463,11 @@ export default function UsersPage() {
               <button
                 type="button"
                 onClick={() => setIsVideoModalOpen(true)}
-                className="
-                  group relative overflow-hidden rounded-xl p-[1.5px]
-                  bg-[linear-gradient(180deg,#9F028D_0%,#0E1896_105%)]
-                  shadow-[0_16px_38px_rgba(87,35,148,0.18)]
-                  transition duration-300
-                  hover:-translate-y-0.5 hover:brightness-110
-                "
+                className="group relative overflow-hidden rounded-xl p-[1.5px] bg-[linear-gradient(180deg,#9F028D_0%,#0E1896_105%)] shadow-[0_16px_38px_rgba(87,35,148,0.18)] transition duration-300 hover:-translate-y-0.5 hover:brightness-110"
               >
                 <span className="absolute inset-0 bg-[linear-gradient(90deg,rgba(255,255,255,0.3),transparent,rgba(255,255,255,0.28))] opacity-0 transition duration-500 group-hover:opacity-100 group-hover:animate-[shimmer_1.4s_ease-in-out]" />
                 <span
-                  className="
-                    relative flex h-full w-full items-center justify-center gap-2
-                    rounded-[10px]
-                    bg-white/90
-                    px-8 py-3
-                    text-sm font-semibold
-                    text-[#4D267F]
-                    shadow-sm
-                  "
+                  className="relative flex h-full w-full items-center justify-center gap-2 rounded-[10px] bg-white/90 px-8 py-3 text-sm font-semibold text-[#4D267F] shadow-sm"
                 >
                   <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[linear-gradient(180deg,#9F028D_0%,#0E1896_105%)] text-white shadow-[0_10px_24px_rgba(110,33,158,0.3)]">
                     <svg
